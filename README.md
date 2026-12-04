@@ -1,5 +1,4 @@
-# 💫 About Me:
-i am meet sahu currently studying MBA-Tech Computer engineering from NMIMS i know C++ java C python sql canva premier<br>pro,filmora,aftereffects,photoshop,wordpress javascript nodejs etc<br>
+
 
 
 ## 🌐 Socials:
